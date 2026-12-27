@@ -16,12 +16,13 @@ https://raw.githubusercontent.com/s17765152890-gif/dsh-plugin-index/main/index.j
 
 | 包名 | 标题 | 版本 | 仓库 |
 |---|---|---|---|
-| `dsh-usage-quota` | 用量与思考强度 | 1.0.2 | https://github.com/s17765152890-gif/dsh-usage-quota |
-| `dsh-model-select-test` | 模型测试与目录刷新 | 0.2.0 | https://github.com/s17765152890-gif/dsh-model-select-test |
-| `dsh-opencode-go-catalog` | OpenCode Go 目录同步 | 0.3.0 | https://github.com/s17765152890-gif/dsh-opencode-go-catalog |
+| `dsh-usage-quota` | 用量与思考强度 | 1.0.3 | https://github.com/s17765152890-gif/dsh-usage-quota |
+| `dsh-model-select-test` | 模型测试与目录刷新 | 0.2.3 | https://github.com/s17765152890-gif/dsh-model-select-test |
+| `dsh-opencode-go-catalog` | OpenCode Go 目录同步 | 0.3.2 | https://github.com/s17765152890-gif/dsh-opencode-go-catalog |
+| `dsh-session-cwd-opener` | 会话目录与文件夹配色 | 0.1.2 | https://github.com/s17765152890-gif/dsh-session-folders |
+| `dsh-easyproxy` | DSH-easyproxy 代理配置 | 0.1.0 | https://github.com/s17765152890-gif/DSH-easyproxy |
 
-三个条目都使用 **git 源**（`source.type = "git"`，固定到提交 SHA），因此不依赖 npm 发布；安装时 DSH 会用
-`git+https://github.com/<owner>/<repo>.git#<commit>` 作为安装参数。
+所有已收录版本都使用 **npm 源**（`source.type = "npm"`），发布到官方 npm registry；安装时 DSH 会按包名和版本拉取。
 
 ## 格式说明
 
